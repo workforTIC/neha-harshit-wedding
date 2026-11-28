@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#354332">
+  <meta name="description" content="हर्षित शर्मा और नेहा शर्मा का शुभ विवाह, गुरुवार 3 दिसंबर 2026। मांगलिक कार्यक्रम, स्थान और उपस्थिति की पुष्टि।">
+  <meta property="og:title" content="हर्षित और नेहा | शुभ विवाह">
+  <meta property="og:description" content="3 दिसंबर 2026 · प्रयागराज | शर्मा परिवार का स्नेह निमंत्रण">
+  <meta property="og:image" content="images/mandap.jpg">
+  <title>हर्षित और नेहा | शुभ विवाह</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="invite.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="monogram" href="#home" aria-label="हर्षित और नेहा, मुखपृष्ठ">हर्षित <span>संग</span> नेहा</a>
+    <nav aria-label="निमंत्रण के अनुभाग"><a href="#events">कार्यक्रम</a><a href="#venues">स्थान</a><a href="#rsvp">उपस्थिति</a></nav>
+  </header>
+  <audio id="invite-music" src="images/invitation.wav" preload="none" loop></audio>
+  <button class="music-toggle" type="button" aria-label="संगीत चलाएँ" aria-pressed="false" title="संगीत चलाएँ" hidden>♫</button>
+  <main id="home">
+    <section class="hero" aria-labelledby="couple-title">
+      <div class="hero-inner">
+        <img class="mandap-art" src="images/mandap.jpg" width="1024" height="1536" alt="" fetchpriority="high">
+        <div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="hero-copy">
+          <p class="kicker">शर्मा परिवार का स्नेह निमंत्रण</p>
+          <div class="ornament" aria-hidden="true">❦</div>
+          <h1 id="couple-title" tabindex="-1">हर्षित <span>संग</span> नेहा</h1>
+          <p class="hero-date"><time datetime="2026-12-03">गुरुवार, ३ दिसंबर २०२६</time> <span>✧</span> प्रयागराज</p>
+          <a class="button primary" href="#blessing">निमंत्रण पढ़ें</a>
+        </div>
+        <div class="entrance" id="entrance" hidden>
+          <div class="shutter shutter-left" aria-hidden="true"></div>
+          <div class="shutter shutter-right" aria-hidden="true"></div>
+          <button type="button" id="open-invite" class="invite-seal"><span aria-hidden="true">❋</span>निमंत्रण खोलें</button>
+          <button class="skip-intro" type="button" id="skip-invite">सीधे निमंत्रण देखें</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="blessing section" id="blessing">
+      <img class="ganesh" src="images/ganesh.jpg" width="284" height="281" alt="" loading="lazy">
+      <p class="kicker">शुभारंभ</p>
+      <h2>॥ श्री गणेशाय नमः ॥</h2>
+      <p class="mantra">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+      <p class="intro">हर्षित और नेहा के मंगल परिणयोत्सव में सपरिवार पधारें और नवयुगल को अपना शुभ आशीष दें।</p>
+      <figure class="couple-portrait"><img src="images/photo-1.jpg" width="1600" height="1067" alt="हर्षित और नेहा साथ में" loading="lazy"></figure>
+      <div class="family">
+        <article><p class="eyebrow">वर</p><h3>हर्षित शर्मा</h3><p>सुपुत्र श्रीमती मंजू देवी एवं श्री गोपाल शर्मा</p><p class="location">डकीनगंज, पेरियाटोला, मीरजापुर</p></article>
+        <span class="family-mark" aria-hidden="true">❧</span>
+        <article><p class="eyebrow">वधू</p><h3>नेहा शर्मा</h3><p>सुपुत्री श्रीमती रितु देवी एवं श्री अनिल कुमार शर्मा</p><p class="location">राजापुर, प्रयागराज</p></article>
+      </div>
+    </section>
+
+    <section class="date-section section" aria-labelledby="date-heading">
+      <h2 id="date-heading" tabindex="-1">विवाह की शुभ तिथि</h2>
+      <div class="scratch" id="date-card">
+        <div class="under-date"><time datetime="2026-12-03"><strong>०३</strong> दिसंबर २०२६</time><span>गुरुवार</span></div>
+        <canvas id="scratch" aria-hidden="true"></canvas>
+      </div>
+      <button type="button" class="text-button" id="reveal-date" hidden>तारीख दिखाएँ</button>
+    </section>
+
+
+
+    <section class="section" id="events">
+      <div class="ornament" aria-hidden="true">❦</div>
+      <h2>मांगलिक कार्यक्रम</h2>
+      <ol class="celebrations">
+        <li class="haldi"><div class="event-emblem" aria-hidden="true">✺</div><p class="eyebrow"><time datetime="2026-12-01">मंगलवार · १ दिसंबर</time></p><h3>मटिमंगरा / हल्दी</h3></li>
+        <li class="mehendi"><div class="event-emblem" aria-hidden="true">❦</div><p class="eyebrow"><time datetime="2026-12-02">बुधवार · २ दिसंबर</time></p><h3>भतवान / मेहंदी</h3></li>
+        <li class="wedding-day"><img class="event-art" src="images/ritual.jpg" width="174" height="152" alt="" loading="lazy"><p class="eyebrow"><time datetime="2026-12-03">गुरुवार · ३ दिसंबर</time></p><h3>बारात व शुभ विवाह</h3><p>बारात दोपहर ३ बजे मीरजापुर स्थित निज निवास से प्रस्थान करेगी।</p><a href="#wedding-venue">विवाह स्थल देखें</a></li>
+        <li class="arrival"><img class="event-art" src="images/procession.jpg" width="224" height="145" alt="" loading="lazy"><p class="eyebrow"><time datetime="2026-12-04">शुक्रवार · ४ दिसंबर</time></p><h3>वधू आगमन</h3></li>
+        <li class="reception"><div class="event-emblem" aria-hidden="true">✾</div><p class="eyebrow"><time datetime="2026-12-05T19:00:00+05:30">शनिवार · ५ दिसंबर</time></p><h3>बहूभोज</h3><p>शाम ७ बजे से · निज निवास, मीरजापुर</p><a href="#reception-venue">बहूभोज का स्थान देखें</a></li>
+      </ol>
+    </section>
+
+    <section class="section venues-section" id="venues">
+      <p class="kicker">कैसे पहुँचें</p>
+      <h2>समारोह के स्थान</h2>
+      <div class="venues">
+        <article id="wedding-venue">
+          <p class="eyebrow">३ दिसंबर · शुभ विवाह</p>
+          <h3>द बैंड वेडिंग पॉइंट</h3>
+          <p>खान चौराहा के पास, महेवा, नैनी, प्रयागराज</p>
+          <details><summary>बारात का मार्ग</summary><p>बारात दोपहर ३ बजे निज निवास से निजी साधनों द्वारा महेवा गेट के पीछे तुलाकी मिष्ठान, नैनी पहुँचेगी। वहाँ से बारात विवाह स्थल के लिए प्रस्थान करेगी।</p></details>
+          <a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Band%20Wedding%20Point%20Khan%20Chauraha%20Mahewa%20Naini%20Prayagraj" target="_blank" rel="noopener">नक्शे में देखें</a>
+        </article>
+        <article id="reception-venue">
+          <p class="eyebrow">५ दिसंबर · बहूभोज</p>
+          <h3>शर्मा परिवार का निवास</h3>
+          <p>डकीनगंज, पेरियाटोला, मीरजापुर</p>
+          <a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%A4%A1%E0%A4%95%E0%A5%80%E0%A4%A8%E0%A4%97%E0%A4%82%E0%A4%9C%20%E0%A4%AA%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%9F%E0%A5%8B%E0%A4%B2%E0%A4%BE%20%E0%A4%AE%E0%A5%80%E0%A4%B0%E0%A4%9C%E0%A4%BE%E0%A4%AA%E0%A5%81%E0%A4%B0" target="_blank" rel="noopener">नक्शे में देखें</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section countdown-section" aria-labelledby="countdown-heading">
+      <div class="ornament" aria-hidden="true">❦</div>
+      <h2 id="countdown-heading">विवाह का इंतज़ार</h2>
+      <p id="countdown-caption">बारात प्रस्थान तक</p>
+      <div class="countdown" id="countdown" role="timer" aria-label="बारात प्रस्थान तक शेष समय">
+        <div><b id="days">–</b><span>दिन</span></div>
+        <div><b id="hours">–</b><span>घंटे</span></div>
+        <div><b id="minutes">–</b><span>मिनट</span></div>
+        <div><b id="seconds">–</b><span>सेकंड</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="ornament" aria-hidden="true">❦</div>
+      <h2>हर्षित और नेहा की तस्वीरें</h2>
+      <div class="gallery-feature" hidden>
+        <button class="gallery-step" id="previous-card" aria-label="पिछली तस्वीर" type="button">‹</button>
+        <a id="featured-card" href="images/photo-1.jpg" data-caption="हर्षित और नेहा">
+          <img src="images/photo-1.jpg" width="1600" height="1067" loading="lazy" alt="">
+          <span aria-live="polite">हर्षित और नेहा</span>
+        </a>
+        <button class="gallery-step" id="next-card" aria-label="अगली तस्वीर" type="button">›</button>
+      </div>
+      <div class="gallery photo-thumbnails" aria-label="तस्वीरें चुनें">
+        <a href="images/photo-1.jpg" data-caption="हर्षित और नेहा" aria-label="हर्षित और नेहा"><img src="images/photo-1.jpg" width="1600" height="1067" loading="lazy" alt=""></a>
+        <a href="images/photo-2.jpg" data-caption="अंगूठी की रस्म" aria-label="अंगूठी की रस्म"><img src="images/photo-2.jpg" width="1067" height="1600" loading="lazy" alt=""></a>
+        <a href="images/photo-3.jpg" data-caption="हाथों में हाथ" aria-label="हाथों में हाथ"><img src="images/photo-3.jpg" width="1066" height="1600" loading="lazy" alt=""></a>
+        <a href="images/photo-4.jpg" data-caption="अंगूठी की रस्म की एक और झलक" aria-label="अंगूठी की रस्म की एक और झलक"><img src="images/photo-4.jpg" width="1067" height="1600" loading="lazy" alt=""></a>
+        <a href="images/photo-5.jpg" data-caption="साथ में एक तस्वीर" aria-label="साथ में एक तस्वीर"><img src="images/photo-5.jpg" width="1067" height="1600" loading="lazy" alt=""></a>
+        <a href="images/photo-6.jpg" data-caption="एक-दूसरे के साथ" aria-label="एक-दूसरे के साथ"><img src="images/photo-6.jpg" width="1067" height="1600" loading="lazy" alt=""></a>
+        <a href="images/photo-7.jpg" data-caption="हर्षित" aria-label="हर्षित"><img src="images/photo-7.jpg" width="1066" height="1600" loading="lazy" alt=""></a>
+        <a href="images/photo-8.jpg" data-caption="नेहा" aria-label="नेहा"><img src="images/photo-8.jpg" width="1068" height="1600" loading="lazy" alt=""></a>
+      </div>
+      <details class="invitation-pages">
+        <summary>मूल विवाह पत्रिका देखें</summary>
+        <div class="gallery card-pages">
+          <a href="images/card-1.jpg" data-caption="स्नेह निमंत्रण"><img src="images/card-1.jpg" width="1122" height="1450" loading="lazy" alt=""><span>स्नेह निमंत्रण</span></a>
+          <a href="images/card-2.jpg" data-caption="शुभ विवाह"><img src="images/card-2.jpg" width="1120" height="1450" loading="lazy" alt=""><span>शुभ विवाह</span></a>
+          <a href="images/card-3.jpg" data-caption="मांगलिक कार्यक्रम"><img src="images/card-3.jpg" width="1122" height="1450" loading="lazy" alt=""><span>मांगलिक कार्यक्रम</span></a>
+          <a href="images/card-4.jpg" data-caption="परिवार का निमंत्रण"><img src="images/card-4.jpg" width="1120" height="1450" loading="lazy" alt=""><span>परिवार का निमंत्रण</span></a>
+        </div>
+      </details>
+      <dialog id="card-viewer" aria-labelledby="card-caption">
+        <form method="dialog"><button aria-label="चित्र बंद करें">×</button></form>
+        <img alt=""><p id="card-caption"></p>
+      </dialog>
+    </section>
+
+    <section class="section response-section" id="rsvp">
+      <h2>क्या आप शामिल होंगे?</h2>
+      <p>अपना जवाब शर्मा परिवार को व्हाट्सऐप पर भेजें।</p>
+      <form id="reply" class="reply">
+        <label for="guest-name">आपका नाम</label>
+        <input id="guest-name" name="name" autocomplete="name" required maxlength="80">
+        <fieldset class="choices">
+          <legend>अपनी उपस्थिति बताएँ</legend>
+          <label><input type="radio" name="attendance" value="yes" checked> मैं शामिल होऊँगा / होऊँगी</label>
+          <label><input type="radio" name="attendance" value="no"> मैं शामिल नहीं हो पाऊँगा / पाऊँगी</label>
+        </fieldset>
+        <div id="guest-field">
+          <label for="guest-count">आपको मिलाकर कुल मेहमान</label>
+          <div class="guest-stepper">
+            <button type="button" id="fewer-guests" aria-label="एक मेहमान कम करें" disabled>−</button>
+            <input id="guest-count" name="guests" type="number" min="1" step="1" value="1" inputmode="numeric" required>
+            <button type="button" id="more-guests" aria-label="एक मेहमान और जोड़ें">+</button>
+          </div>
+        </div>
+        <label for="message">शुभकामनाएँ या संदेश</label>
+        <textarea id="message" name="message" rows="3" maxlength="500"></textarea>
+        <button class="button primary" type="submit">व्हाट्सऐप में जवाब खोलें</button>
+        <p id="reply-status" role="status"></p>
+      </form>
+      <p class="contact">संपर्क · <a href="tel:+919839417448">९८३९४ १७४४८</a></p>
+    </section>
+
+    <section class="section blessings-section" id="wishes">
+      <div class="ornament" aria-hidden="true">❦</div>
+      <h2>नवयुगल को आशीर्वाद</h2>
+      <p>आपके स्नेह और आशीर्वाद के लिए धन्यवाद।</p>
+      <form id="blessing-form" class="blessing-form">
+        <label for="blessing-message">अपना आशीर्वाद लिखें</label>
+        <textarea id="blessing-message" name="blessing" rows="3" maxlength="500" required></textarea>
+        <button type="submit" class="button primary">व्हाट्सऐप पर आशीर्वाद भेजें</button>
+        <p id="blessing-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="ornament" aria-hidden="true">❦</div>
+    <p class="footer-names">हर्षित संग नेहा</p>
+    <p>स्नेह सहित, शर्मा परिवार</p>
+    <a id="share" class="button outline" href="https://wa.me/?text=%E0%A4%B9%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A5%87%E0%A4%B9%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9" target="_blank" rel="noopener">व्हाट्सऐप पर निमंत्रण साझा करें</a>
+  </footer>
+</body>
+</html>
